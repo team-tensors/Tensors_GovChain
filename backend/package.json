@@ -4,8 +4,8 @@
   "main": "index.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node index.ts",
-    "dev": "ts-node-dev --respawn --transpile-only index.ts"
+    "start": "node init && ts-node index.ts",
+    "dev": "node init && npx prisma generate && ts-node-dev --respawn --transpile-only index.ts"
   },
   "keywords": [],
   "author": "",
